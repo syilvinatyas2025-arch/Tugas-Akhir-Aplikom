@@ -15,15 +15,14 @@ Repositori ini dibuat untuk memenuhi Tugas Akhir mata kuliah **Aplikasi Komputer
 
 | No | Pertemuan / Topik | Nama Folder / File | Keterangan Singkat |
 | :-: | :--- | :--- | :--- |
-| 1 | Tugas 1 - [Topik Tugas 1] | `[Folder/Tugas-1]` | [Deskripsi singkat tugas 1] |
-| 2 | Tugas 2 - [Topik Tugas 2] | `[Folder/Tugas-2]` | [Deskripsi singkat tugas 2] |
-| 3 | Tugas 3 - [Topik Tugas 3] | `[Folder/Tugas-3]` | [Deskripsi singkat tugas 3] |
-| 4 | Tugas 4 - [Topik Tugas 4] | `[Folder/Tugas-4]` | [Deskripsi singkat tugas 4] |
-| 5 | Tugas 5 - [Topik Tugas 5] | `[Folder/Tugas-5]` | [Deskripsi singkat tugas 5] |
-| 6 | Tugas 6 - [Topik Tugas 6] | `[Folder/Tugas-6]` | [Deskripsi singkat tugas 6] |
-| 7 | Tugas 7 - [Topik Tugas 7] | `[Folder/Tugas-7]` | [Deskripsi singkat tugas 7] |
-| 8 | Tugas 8 - [Topik Tugas 8] | `[Folder/Tugas-8]` | [Deskripsi singkat tugas 8] |
-
+| 1 | Tugas 1 - Pengenalan Software Matematika | `Folder/Tugas-1` | Catatan software matematika & analisis 5W1H. |
+| 2 | Tugas 2 - Pengenalan Euler Math Toolbox | `Folder/Tugas-2` | Latihan awal & eksplorasi EMT. |
+| 3 | Tugas 3 - EMT untuk Aljabar | `Folder/Tugas-3` | Komputasi & manipulasi aljabar di EMT. |
+| 4 | Tugas 4 - EMT untuk Plot 2D | `Folder/Tugas-4` | Visualisasi grafik 2D menggunakan EMT. |
+| 5 | Tugas 5 - EMT untuk Plot 3D | `Folder/Tugas-5` | Visualisasi grafik 3D menggunakan EMT. |
+| 6 | Tugas 6 - EMT untuk Kalkulus | `Folder/Tugas-6` | Komputasi kalkulus menggunakan EMT. |
+| 7 | Tugas 7 - Geometri dengan EMT | `Folder/Tugas-7` | Visualisasi & perhitungan geometri di EMT. |
+| 8 | Tugas 8 - Geometri Lanjutan & Statistika EMT | `Folder/Tugas-8` | Geometri lanjutan & statistika di EMT. |
 ---
 
 ## Keterangan Isi Setiap Folder
